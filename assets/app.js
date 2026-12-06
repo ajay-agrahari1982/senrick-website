@@ -7,7 +7,7 @@
       WhatsApp step still works on its own — email sending will just be
       silently skipped.
    ========================================================================= */
-const SALON_WHATSAPP = '917007636989';
+const SALON_WHATSAPP = '917905029282';
 const EMAILJS_PUBLIC_KEY  = 'OcCLQcS_O1faGgUDH';
 const EMAILJS_SERVICE_ID  = 'service_u01gss4';
 const EMAILJS_TEMPLATE_ID = 'template_ymq2i74';
@@ -576,9 +576,9 @@ servicesDropTrigger.addEventListener('click', e=>{
   const messages = document.getElementById('chatMessages');
   const input = document.getElementById('chatInput');
   const sendBtn = document.getElementById('chatSend');
-  const WA_NUMBER = '917007636989';
+  const WA_NUMBER = '917905029282';
 
-  const BASE_INFO = `BRANCHES: Golghar Studio — phone 79921 84502; Betiahata Studio — phone 85740 03784; Gorakhnath Studio — phone 9278 018885. Main line 79050 29282. Email senrickbeauty@gmail.com. WhatsApp 70076 36989.`;
+  const BASE_INFO = `BRANCHES: Golghar Studio — phone 79921 84502; Betiahata Studio — phone 85740 03784; Gorakhnath Studio — phone 9278 018885. Main line 79050 29282. Email senrickbeauty@gmail.com. WhatsApp 79050 29282.`;
 
   let history = [];
   let sample = null;
@@ -879,7 +879,7 @@ function sendContactWhatsApp(){
   const message = document.getElementById('contactMessage').value.trim();
   if(!message){ showToast('Please write a message first'); return; }
   const text = `Hi Senrick,\nName: ${name || '(not provided)'}\nMessage: ${message}`;
-  const waUrl = `https://wa.me/917007636989?text=${encodeURIComponent(text)}`;
+  const waUrl = `https://wa.me/917905029282?text=${encodeURIComponent(text)}`;
   const waLink = document.createElement('a');
   waLink.href = waUrl; waLink.target = '_blank'; waLink.rel = 'noopener';
   document.body.appendChild(waLink); waLink.click(); waLink.remove();
@@ -1013,7 +1013,7 @@ function checkout(){
   const lines = cart.map((i,idx)=> (idx+1)+'. '+i.name+' x'+i.qty+' — ₹'+(i.price*i.qty)).join('\n');
   const msg = 'Hi Senrick, I would like to place an order:\n\n'+lines+'\n\nTotal: ₹'+total+(DISCOUNT_PERCENT>0?' (incl. '+DISCOUNT_PERCENT+'% discount)':'')+'\n\nName: '+name+'\nMobile: '+digits+
     '\n\nPlease confirm availability — I understand you will contact me to confirm delivery and share UPI payment details.';
-  const url = 'https://wa.me/917007636989?text='+encodeURIComponent(msg);
+  const url = 'https://wa.me/917905029282?text='+encodeURIComponent(msg);
   let opened = null;
   try{ opened = window.open(url, '_blank', 'noopener'); }catch(e){}
   cart = []; saveCart();
