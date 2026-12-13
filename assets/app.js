@@ -108,7 +108,7 @@ const SERVICES = [
   {cat:'waxing', grp:'Waxing (Rica)', name:'Half Back (Rica)', price:'₹300'},
   {cat:'waxing', grp:'Waxing (Rica)', name:'Full Back (Rica)', price:'₹600'},
   {cat:'waxing', grp:'Waxing (Rica)', name:'Abdomen (Rica)', price:'₹600'},
-  {cat:'waxing', grp:'Waxing (Rica)', name:'Full Body (Rica)', price:'₹3,000'},
+  {cat:'waxing', grp:'Waxing (Rica)', name:'Full Body (Rica)', price:'₹3,500'},
   {cat:'waxing', grp:'Waxing (Normal)', name:'Underarm (Normal)', price:'₹50'},
   {cat:'waxing', grp:'Waxing (Normal)', name:'Full Hand (Normal)', price:'₹400'},
   {cat:'waxing', grp:'Waxing (Normal)', name:'Half Leg (Normal)', price:'₹400'},
